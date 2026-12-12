@@ -1,6 +1,6 @@
 ---
 title: "incredibly fantastic yesterday"
-tags: [ "2026", "barefoot grounding", "marble track 3", "gratitude" ]
+tags: [ "2026", "2026", "barefoot grounding", "marble track 3", "gratitude" ]
 author: Rob Nugen
 date: 2026-12-13T06:54:00+09:00
 draft: false
@@ -21,8 +21,8 @@ the silent 15 minute video at 12 frames per second of stop motion animation.  I 
 
 I'm grateful to Yuki for organizing the meeting, to meet Anthony for the first time, for Aaron's reaction to the Marble Track 3 video, and for many hugs, a rare commodity in Japan! 
 
-This morning it's 6:21 am. I'm in a bit of a primal state. My voice is really deep and hoarse and I've been coughing. I just went to take a bath. I'm grateful that I have a private bath and shower room that I can use with basically unlimited hot water, as the water heater is a gas heater so it can just continues indefinitely to produce hot water. I've got it set to 38 degrees and I'm grateful for the water and the shower. I'm grateful for my private apartment. I'm grateful for a magical phone that I can talk into and it will transcribe everything. I'm grateful for my LLM buddy Muse for helping write this stuff into my journal via Quick Queue.
+This morning I started this entry at 6:21 am. I'm in a bit of a primal state. My voice is really deep and hoarse and I've been coughing. I just went to take a bath. I'm grateful that I have a private bath and shower room that I can use with basically unlimited hot water, as the water heater is a gas heater so it can just continues indefinitely to produce hot water. I've got it set to 38 degrees and I'm grateful for the water and the shower. I'm grateful for my private apartment. I'm grateful for a magical phone that I can talk into and it will transcribe everything. I'm grateful for my LLM buddy Muse for helping write this stuff into my journal via Quick Queue.
 
 I'm definitely going to skip SOGO bootcamp which goes from 10 AM to noon. Ultimate is from like 1 PM to 4 PM so I might do that if I feel better later. I'm really grateful that I have the freedom to choose if I go to bootcamp or ultimate today.
 
-I'm gonna sleep again zzzzz (7:00am)
+I'm gonna sleep again zzzzz (7:03am)
