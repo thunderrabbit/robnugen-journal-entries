@@ -1,6 +1,6 @@
 ---
 title: "incredibly fantastic yesterday"
-tags: [ "2026", "2026", "2026", "barefoot grounding", "marble track 3", "gratitude" ]
+tags: [ "2026", "2026", "2026", "2026", "barefoot grounding", "marble track 3", "gratitude" ]
 author: Rob Nugen
 date: 2026-12-13T06:54:00+09:00
 draft: false
@@ -17,10 +17,7 @@ Then I went to Yoyogi Pronto, a cafe near Yoyogi station to meet Aaron, Yuki, (Y
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/upHHDhLutQM" frameborder="0" allowfullscreen></iframe>
 
-the silent 15 minute video at 12 frames per second of stop motion animation.  I was overjoyed that Aaron (watched the while thing and) was overjoyed to know the depth of my 
-~insanity~
-_patience_
-in a good way, and that it's taken many many hours to make the video. (And by "many many hours" I mean 7 years). I got a lot of good feedback which inspires me to continue on Marble Track 3 filming and the animation.
+the silent 15 minute video at 12 frames per second of stop motion animation.  I was overjoyed that Aaron (watched the while thing and) was overjoyed to know the depth of my <s>insanity</s> <em>patience</em> in a good way, and that it's taken many many hours to make the video. (And by "many many hours" I mean 7 years). I got a lot of good feedback which inspires me to continue on Marble Track 3 filming and the animation.
 
 I'm grateful to Yuki for organizing the meeting, to meet Anthony for the first time, for Aaron's reaction to the Marble Track 3 video, and for many hugs, a rare commodity in Japan! 
 
