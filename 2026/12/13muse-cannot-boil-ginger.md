@@ -1,6 +1,6 @@
 ---
 title: "Muse cannot boil ginger"
-tags: [ "2026", "2026", "2026", "muse", "cough", "divine timing" ]
+tags: [ "2026", "muse", "cough", "divine timing" ]
 author: Rob Nugen
 date: 2026-12-13T19:10:00+09:00
 draft: false

@@ -1,0 +1,19 @@
+---
+title: "Dream: reptile land"
+tags: [ "2026", "" ]
+author: Rob Nugen
+date: 2026-12-28T07:55:00+09:00
+draft: false
+---
+
+<p class="dream">I was at some kind of a farm with a large watering hole that was like maybe 25 meters across and 10 meters deep. Well, the hole was 10 meters and then the water was 10 meters deep inside there. And there was a large, like one meter diameter, pipe, what's it like a sewer pipe, emanating into the water. And I saw a very large eel, like a meter in diameter, coming out of the pipe. And it was swimming around, then it went back into the pipe, or then came back out, or something.</p>
+
+<p class="dream">Then there was, the area was prone to having alligators. And we saw, or I saw, an alligator. I was trying to throw rocks at it, but the rocks were too big for me to throw very accurately. But the alligator did start to run away. And I told someone in the dream, I was like, hey, there's an alligator, you better watch it.</p>
+
+<p class="dream">Then I was trying to climb. Oh, I found a gold coin that was in my coin collection, but it was all like incredibly corroded. I guess it wasn't gold. That I gave to a guy who I know from my men's group, who has been in Japan for a long time and recently got a job as a coin grading expert. And he said that he could tell it was quite old. And he described that the corrosion was not because someone had like smashed it with a hammer, but that it was something that had happened over time. And he had to go up, how to explain this. There was like, well, it was like two stories of ladders going up that he went up to the ground level. But I was also on the ground level, and I tried to go up the ladders as well. I had trouble. I was like pulling myself up with my hands and no feet. But I got up to the level he was on. And I asked my friends for support to get up the next level. But then I realized that the way was blocked. But if I went to the left, then there was a door at the same level, which was equivalent to the upper level, where the ladder had been on the right hand side. So it was very odd geometry of this place. And none of these that I noticed were dream signs, by the way.</p>
+
+<p class="dream">Then I went to an area, like a room, where there was more alligators. And everybody kind of climbed up onto a bed to get safely away from the alligator. And there was too many people to each have a separate place on the bed. So we kind of were, one guy was laying on a pillow, and I lay in between his legs, facing away from him. And someone was leaning, facing away from me. And there were other people on the bed as well. But we're all trying to stay away from the alligator.</p>
+
+<p class="dream">Then someone was presenting to me an idea that I could, it was something like, I could, the guy behind me, he had a machine shop, and he could make replacement parts for an airplane as needed, at a very cheap price. And as that presentation was going, the guy behind me was like, oh, why should it be very cheap? And then the presentation continued, saying that I could connect it to a restaurant, and that the restaurant would have promotions inside their menus about the airplane ride offer that I had available, and that I got the parts from this guy's machine shop. So it was a quite convoluted scheme, and it was hard to understand the logic behind it. And I didn't agree to anything, but just listened, until I either kind of thought that maybe I get it, but wasn't interested, or just I never got it. I don't know which it was. And that's basically what I can remember right now.</p>
+
+<p class="dream">Seeing the reptile, the eel inside the water, was the most vivid part. I can remember seeing its eye and its smile, so to speak. Although it was definitely eel-shaped, not a human smile.</p>
